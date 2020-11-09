@@ -53,7 +53,7 @@ Spear
 Wildlife whirl | Summon Wildlife that swirls around you and afflicts damage, keeping your foes at a distance
 
 ### Gatherer
-![gatherer image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/bacd7058f43de394802398bbb6db53c2/GATHERER%403x.png)
+![gatherer image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/1a3e6bd4a25a1d3273a4db9c0423597d/GATHERER%403x.png)
 #### Weapon
 Gathering knife
 #### Traits

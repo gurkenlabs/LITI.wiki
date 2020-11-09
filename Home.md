@@ -1,6 +1,6 @@
 ## Welcome to the LITI wiki!
 
-### Notes 2020-11-08
+### Meeting Notes 2020-11-08
 
 - Free-for-all
   - Team focussed Game design limits scaling

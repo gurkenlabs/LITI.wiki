@@ -11,6 +11,11 @@
     * Smash dinosaur eggs
 
 ## Classes / Traits / Abilities
+### Base Abilities (Deplete Stamina)
+* Strike | Attack using the class weapon
+* Dash   | Leap to the direction currently aimed in
+* Block  | Decrease incoming damage
+
 ### Warrior
 ![warrior image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/fc4c612f776168589cebdad429f9d71f/WARRIOR%403x.png)
 #### Weapon
@@ -18,9 +23,10 @@ Axe
 #### Traits
 * ✔️ Damage
 * ✔️ Health
-* ❌ Speed
+* ❌ Stamina
 * ❌ Range 
-#### Abilities
+#### Special Ability
+Force of Nature | Rips a huge rock from the ground and hurls it into the direction currently aimed in. Afflicts great damage and stuns on impact.
 
 ### Shaman
 ![shaman image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/41fc330ae20cd7b7eeb4844ac27a3aa5/SHAMAN%403x.png)
@@ -29,9 +35,10 @@ Staff
 #### Traits
 * ✔️ Damage
 * ❌ Health
-* ❌ Speed
+* ❌ Stamina
 * ✔️ Range 
-#### Abilities
+#### Special Ability
+Lightning | Ram Staff into the ground to conjure lightning, afflict damage and apply burn to all foes in AoE
 
 ### Huntress
 ![huntress image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/f7dd3aa0afe8baa5e7cc56858e3359d7/HUNTRESS%403x.png)
@@ -40,9 +47,10 @@ Spear
 #### Traits
 * ❌ Damage
 * ❌ Health
-* ✔️ Speed
+* ✔️ Stamina
 * ✔️ Range 
-#### Abilities
+#### Special Ability
+
 
 ### Gatherer
 ![gatherer image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/bacd7058f43de394802398bbb6db53c2/GATHERER%403x.png)
@@ -51,9 +59,9 @@ Gathering knife
 #### Traits
 * ❌ Damage
 * ✔️ Health
-* ✔️ Speed
+* ✔️ Stamina
 * ❌ Range 
-
-#### Abilities
+#### Special Ability
+Mushroom frenzy | Throw mushroom projectiles in all directions that apply poison on impact (and can stay on the ground until someone collides?)
 
 

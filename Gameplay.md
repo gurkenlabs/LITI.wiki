@@ -9,6 +9,10 @@
     * Capture the Chicken
     * Survival of the fittest (last man standing)
     * Smash dinosaur eggs
+  * Fights
+    * All players spawn in base
+    * On low health, players can be finished (Fly outside of the map / towards the fourth wall like Servus Bonus jump)
+    * When killed, respawn in base
 
 ## Classes / Traits / Abilities
 ### Base Abilities (Deplete Stamina)

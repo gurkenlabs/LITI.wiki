@@ -29,7 +29,7 @@ Axe
 * ✔️ Health
 * ❌ Stamina
 * ❌ Range 
-#### Special Ability
+#### Survival Skill 
 Force of Nature | Rips a huge rock from the ground and hurls it into the direction currently aimed in. Afflicts great damage and stuns on impact.
 
 ### Shaman
@@ -41,7 +41,7 @@ Staff
 * ❌ Health
 * ❌ Stamina
 * ✔️ Range 
-#### Special Ability
+#### Survival Skill
 Lightning | Ram Staff into the ground to conjure lightning, afflict damage and apply burn to all foes in AoE
 
 ### Huntress
@@ -53,7 +53,7 @@ Spear
 * ❌ Health
 * ✔️ Stamina
 * ✔️ Range 
-#### Special Ability
+#### Survival Skill
 Wildlife whirl | Summon Wildlife that swirls around you and afflicts damage, keeping your foes at a distance
 
 ### Gatherer
@@ -65,7 +65,7 @@ Gathering knife
 * ✔️ Health
 * ✔️ Stamina
 * ❌ Range 
-#### Special Ability
+#### Survival Skill
 Mushroom frenzy | Throw mushroom projectiles in all directions that apply poison on impact (and can stay on the ground until someone collides?)
 
 

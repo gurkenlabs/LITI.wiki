@@ -59,7 +59,7 @@ Wildlife whirl | Summon Wildlife that swirls around you and afflicts damage, kee
 ### Gatherer
 ![gatherer image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/1a3e6bd4a25a1d3273a4db9c0423597d/GATHERER%403x.png)
 #### Weapon
-Gathering knife
+Bone
 #### Traits
 * ❌ Damage
 * ✔️ Health

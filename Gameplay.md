@@ -14,73 +14,24 @@
     * On low health, players can be finished (Fly outside of the map / towards the fourth wall like Servus Bonus jump)
     * When killed, respawn in base
 
-## Traits / Abilities / Classes
-### Traits
-There are six traits that each have a base value. Every player class has a static modifier for each trait that determines the absolute value.
-#### 👊 Damage (Base Value: 10)
-Determines how many hitpoints a successful attack can remove from the enemy
-#### 🦌 Stamina (Base Value: 50)
-Determines how often a character can dash and block
-#### ❤️ Health (Base Value: 50)
-Determines how many hitpoints a character has
-#### 🏹 Range (Base Value: 10)
-Determines the range of a character's melee attack
-#### 🦎 Recovery (Base Value: 0.1)
-Determines how fast depleted stamina is regained
-#### 🐇 Mobility (Base Value: 50)
-Determines acceleration and velocity of a character
-
+## Abilities / Traits /Classes
 ### Abilities
 * Strike | Attack using the class weapon
 * Dash   | Leap to the direction currently aimed in. Costs stamina.
 * Block  | Block incoming damage while holding. Drains stamina, causes exhaustion when stamina is depleted.
 
-### Warrior
-![warrior image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/fc4c612f776168589cebdad429f9d71f/WARRIOR%403x.png)
-#### Weapon
-Axe
-#### Traits
-* ✔️ Damage
-* ✔️ Health
-* ❌ Stamina
-* ❌ Range 
-#### Survival Skill 
-Force of Nature | Rips a huge rock from the ground and hurls it into the direction currently aimed in. Afflicts great damage and stuns on impact.
+### Traits
+There are six traits that each have a base value. Every player class has a static modifier for each trait that determines the absolute value.
+* 👊 Damage: Determines how many hitpoints a successful attack can remove from the enemy
+* 🦌 Stamina: Determines how often a character can dash and block
+* ❤️ Health: Determines how many hitpoints a character has
+* 🏹 Range: Determines the range of a character's melee attack
+* 🦎 Recovery: Determines how fast depleted stamina is regained
+* 🐇 Mobility: Determines acceleration, velocity and dash distance of a character
 
-### Shaman
-![shaman image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/41fc330ae20cd7b7eeb4844ac27a3aa5/SHAMAN%403x.png)
-#### Weapon
-Staff
-#### Traits
-* ✔️ Damage
-* ❌ Health
-* ❌ Stamina
-* ✔️ Range 
-#### Survival Skill
-Lightning | Ram Staff into the ground to conjure lightning, afflict damage and apply burn to all foes in AoE
-
-### Huntress
-![huntress image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/f7dd3aa0afe8baa5e7cc56858e3359d7/HUNTRESS%403x.png)
-#### Weapon
-Spear
-#### Traits
-* ❌ Damage
-* ❌ Health
-* ✔️ Stamina
-* ✔️ Range 
-#### Survival Skill
-Wildlife whirl | Summon Wildlife that swirls around you and afflicts damage, keeping your foes at a distance
-
-### Gatherer
-![gatherer image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/1a3e6bd4a25a1d3273a4db9c0423597d/GATHERER%403x.png)
-#### Weapon
-Bone
-#### Traits
-* ❌ Damage
-* ✔️ Health
-* ✔️ Stamina
-* ❌ Range 
-#### Survival Skill
-Mushroom frenzy | Throw mushroom projectiles in all directions that apply poison on impact (and can stay on the ground until someone collides?)
-
-
+|               |Weapon| 👊 Damage     | 🦌 Stamina | ❤️ Health | 🏹 Range | 🦎 Recovery | 🐇 Mobility | 🔥 Survival Skill | 
+| ------------- |:----:|:-------------:|:-----------:|:---------:|:--------:|:------------:|:-----------:|:-----------------:|
+|<img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/fc4c612f776168589cebdad429f9d71f/WARRIOR%403x.png" width="64"> <br> Warrior|Stone Axe  |🟢20|🔴60 |🟡100|🔴30|🔴0.75|🔴60|**Force of Nature** <br> Rips a huge rock from the ground and hurls it into the direction currently aimed in. Afflicts great damage and stuns on impact.|
+|<img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/41fc330ae20cd7b7eeb4844ac27a3aa5/SHAMAN%403x.png" width="64"> <br> Shaman|Wooden Staff |🟢20|🔴60 |🔴70 |🟢50|🟡0.90|🔴60|**Tempest Dance** <br> Conjure a storm cloud that shoots thunderbolts, afflicting damage periodically in the area.|
+|<img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/f7dd3aa0afe8baa5e7cc56858e3359d7/HUNTRESS%403x.png" width="64"> <br> Huntress|Spear    |🟡15|🟢100|🔴70 |🟡40|🟢1.25|🟢90|**Wildlife Whirl** <br> Summon Wildlife that swirls around you and afflicts damage, keeping your foes at a distance|
+|<img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/1a3e6bd4a25a1d3273a4db9c0423597d/GATHERER%403x.png" width="64"> <br> Gatherer|Bone Club|🔴13|🟢100|🟢120|🔴30|🟡0.90|🟡80|**Mushroom Frenzy** <br> Throw mushroom projectiles in all directions that apply poison on impact.|

@@ -14,11 +14,26 @@
     * On low health, players can be finished (Fly outside of the map / towards the fourth wall like Servus Bonus jump)
     * When killed, respawn in base
 
-## Classes / Traits / Abilities
-### Base Abilities (Deplete Stamina)
+## Traits / Abilities / Classes
+### Traits
+There are six traits that each have a base value. Every player class has a static modifier for each trait that determines the absolute value.
+#### 👊 Damage (Base Value: 10)
+Determines how many hitpoints a successful attack can remove from the enemy
+#### 🦌 Stamina (Base Value: 50)
+Determines how often a character can dash and block
+#### ❤️ Health (Base Value: 50)
+Determines how many hitpoints a character has
+#### 🏹 Range (Base Value: 10)
+Determines the range of a character's melee attack
+#### 🦎 Recovery (Base Value: 0.1)
+Determines how fast depleted stamina is regained
+#### 🐇 Mobility (Base Value: 50)
+Determines acceleration and velocity of a character
+
+### Abilities
 * Strike | Attack using the class weapon
-* Dash   | Leap to the direction currently aimed in
-* Block  | Decrease incoming damage
+* Dash   | Leap to the direction currently aimed in. Costs stamina.
+* Block  | Block incoming damage while holding. Drains stamina, causes exhaustion when stamina is depleted.
 
 ### Warrior
 ![warrior image](https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/fc4c612f776168589cebdad429f9d71f/WARRIOR%403x.png)

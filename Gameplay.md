@@ -29,7 +29,7 @@ There are six traits that each have a base value. Every player class has a stati
 * 🦎 Recovery: Determines how fast depleted stamina is regained
 * 🐇 Mobility: Determines acceleration, velocity and dash distance of a character
 
-|               |Weapon| 👊 Damage     | 🦌 Stamina | ❤️ Health | 🏹 Range | 🦎 Recovery | 🐇 Mobility | 🔥 Survival Skill | 
+|               |Weapon| 👊 Damage     | 🦌 Stamina | ❤️ Health | 🏹 Range | 🦎 Recovery | 🐇 Mobility | 🔥<br>Survival Skill | 
 | ------------- |:----:|:-------------:|:-----------:|:---------:|:--------:|:------------:|:-----------:|:-----------------:|
 | <img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/fc4c612f776168589cebdad429f9d71f/WARRIOR%403x.png" width="64"> <br> Warrior|Stone Axe  |🟢<br>20|🔴<br>60 |🟡<br>100|🟡<br>40|🔴<br>0.75|🔴<br>60|**Force of Nature** <br> Rips a huge rock from the ground and hurls it into the direction currently aimed in. Afflicts great damage and stuns on impact.|
 |<img src="https://trello-attachments.s3.amazonaws.com/5fa999ea6ec58e4246172368/5fa9bac7f669370e8ae90132/41fc330ae20cd7b7eeb4844ac27a3aa5/SHAMAN%403x.png" width="64"> <br> Shaman|Wooden Staff |🟢<br>20|🔴<br>60 |🔴<br>70 |🟢<br>50|🟡<br>0.90|🔴<br>60|**Tempest Dance** <br> Conjure a storm cloud that shoots thunderbolts, afflicting damage periodically in the area.|

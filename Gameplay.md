@@ -46,11 +46,11 @@ Players spawn in S0 in a locked state. After a countdown (5s) the game starts an
 Periodically an objective will spawn.
 Only one objective up at a time.
 
-#### Capture the chicken
-Chicken spawns and walks around.
-Channel a chicken for 1s to capture it and bring it to the base and gain EP.
-The player cannot dash, block, or hit anything. Performing these actions will drop the chicken.
-Fixed velocity while the chicken is carried around (not class-specific).
+#### Capture the rabbit
+Rabbit spawns and walks around.
+Channel a rabbitfor 1s to capture it and bring it to the base and gain EP.
+The player cannot dash, block, or hit anything. Performing these actions will drop the rabbit.
+Fixed velocity while the rabbit is carried around (not class-specific).
 
 #### Smash dinosaur egg
 Channel the egg for 4 seconds to destroy it and gain EP

@@ -56,6 +56,14 @@ Fixed velocity while the chicken is carried around (not class-specific).
 Channel the egg for 4 seconds to destroy it and gain EP
 - Idea: leaving the objective spawns a dinosaur 
 
+## Statistics
+  - Kills 
+  - Deaths
+  - Damage done
+  - Damage blocked
+  - Damage received
+  - Objectives
+
 ## Abilities / Traits /Classes
 ### Abilities
 * Strike | Attack using the class weapon

@@ -14,6 +14,23 @@
     * On low health, players can be finished (Fly outside of the map / towards the fourth wall like Servus Bonus jump)
     * When killed, respawn in base
 
+## Progression
+### Evolution Points
+#### Stages
+Level up by collecting Evolution Points for certain events:
+  * Kill Foe
+  * Deal Damage
+  * Block Damage
+  * Finish Objective
+
+| Stage | Required EP | Benefits                     | Handicap | Respawn Countdown | 
+| ----- |:-----------:|:----------------------------:|:--------:|:-----------------:|
+|   0   |             |   None                       |   None   |        8s         |
+|   1   |             |   unlock <br> Survival Skill |   None   |        8s         |
+|   2   |             |   buff traits                |   None   |        8s         |
+|   3   |             |   win game                   |   None   |        8s         |
+
+
 ## Abilities / Traits /Classes
 ### Abilities
 * Strike | Attack using the class weapon

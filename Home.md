@@ -18,3 +18,5 @@ Other player can still reach stage 3 by participating in fights or finishing an 
  * Players at stage 3 don't have any benefits from gaining EP but they can "steal/deny" EP from objectives from other players.
 
 ### Gamemode: Volcano Madness 
+### Gamemode: Fire Supremacy
+Players have to light a beacon with the flame from their base. Channel the beacon for a few seconds to light it. When the beacon is lit, the player gets EP continually until another player lights the beacon.

@@ -23,6 +23,8 @@ Level up by collecting Evolution Points for certain events:
   * Block Damage
   * Finish Objective
 
+EP are instantly awarded and visibly increase the size of the EP bar.
+
 ### Stages
 | Stage | Required EP | Benefits                     | Handicap | Respawn Countdown | 
 | ----- |:-----------:|:----------------------------:|:--------:|:-----------------:|

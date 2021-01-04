@@ -16,13 +16,14 @@
 
 ## Progression
 ### Evolution Points
-#### Stages
+
 Level up by collecting Evolution Points for certain events:
   * Kill Foe
   * Deal Damage
   * Block Damage
   * Finish Objective
 
+### Stages
 | Stage | Required EP | Benefits                     | Handicap | Respawn Countdown | 
 | ----- |:-----------:|:----------------------------:|:--------:|:-----------------:|
 |   0   |             |   None                       |   None   |        8s         |

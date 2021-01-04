@@ -3,6 +3,9 @@ The landing page can be used for quick reminders, more detailed descriptions are
 
 ## Ideas
 
+### Abilities
+ * Blocking could reflect damage on the shaman to extend the "glass-cannon" like char
+
 ### Gamemode: Extinction
 The goal of the game is to extinct all other tribes. This is only possible in stage 3 in which death is permanent.
 Once the first player reaches the third evolution stage, death is permanent and the goal is to extinct all other tribes.

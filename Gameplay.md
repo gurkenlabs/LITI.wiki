@@ -15,10 +15,14 @@
     * When killed, respawn in base
 
 ## Progression
-### Evolution Points
+### Evolution Points (EP)
+A player starts with 0 EP.
+Upon reaching a stage, EP will be reset to 0.
+Upon reaching a new stage the player is healed to 100%
 
 Level up by collecting Evolution Points for certain events:
   * Kill Foe
+    * Hitting a player x seconds before a fall into a cliff grants a kill
   * Deal Damage
   * Block Damage
   * Finish Objective
@@ -26,13 +30,31 @@ Level up by collecting Evolution Points for certain events:
 EP are instantly awarded and visibly increase the size of the EP bar.
 
 ### Stages
-| Stage | Required EP | Benefits                     | Handicap | Respawn Countdown | 
-| ----- |:-----------:|:----------------------------:|:--------:|:-----------------:|
-|   0   |             |   None                       |   None   |        8s         |
-|   1   |             |   unlock <br> Survival Skill |   None   |        8s         |
-|   2   |             |   buff traits                |   None   |        8s         |
-|   3   |             |   win game                   |   None   |        8s         |
+The goal is to reach the third evolution stage as the first player.
+Deaths will cause the player to respawn at their base.
+Players spawn in S0 in a locked state. After a countdown (5s) the game starts and the players are unlocked.
 
+|  Stage | Required EP | Benefits                     | Respawn Countdown | 
+| ------ |:-----------:|:----------------------------:| -----------------:|
+|   S0   |       -     |   None                       |        3s         |
+|   S1   |    1000     |   unlock <br> Survival Skill |        5s         |
+|   S2   |    2000     |   buff traits                |        8s         |
+|   S3   |    2000     |   win game                   |        -         |
+
+### Objectives
+
+Periodically an objective will spawn.
+Only one objective up at a time.
+
+#### Capture the chicken
+Chicken spawns and walks around.
+Channel a chicken for 1s to capture it and bring it to the base and gain EP.
+The player cannot dash, block, or hit anything. Performing these actions will drop the chicken.
+Fixed velocity while the chicken is carried around (not class-specific).
+
+#### Smash dinosaur egg
+Channel the egg for 4 seconds to destroy it and gain EP
+- Idea: leaving the objective spawns a dinosaur 
 
 ## Abilities / Traits /Classes
 ### Abilities

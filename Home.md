@@ -20,3 +20,6 @@ Other player can still reach stage 3 by participating in fights or finishing an 
 ### Gamemode: Volcano Madness 
 ### Gamemode: Fire Supremacy
 Players have to light a beacon with the flame from their base. Channel the beacon for a few seconds to light it. When the beacon is lit, the player gets EP continually until another player lights the beacon.
+
+### Training Mode
+Let players test their character's abilities on a playground map.

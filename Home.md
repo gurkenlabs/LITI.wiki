@@ -2,6 +2,8 @@
 The landing page can be used for quick reminders, more detailed descriptions are to be found on the corresponding sub-pages or the Trello board.
 
 ## Ideas
+### UI
+togglable Post-Game score graphs (think of AoM): EP, HP, DPS, etc. for each player in a timeline. 
 
 ### Abilities
  * Blocking could reflect damage on the shaman to extend the "glass-cannon" like char

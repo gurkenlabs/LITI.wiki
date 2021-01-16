@@ -23,11 +23,13 @@ Upon reaching a new stage the player is healed to 100%
 Level up by collecting Evolution Points for certain events:
   * Kill Foe
     * Hitting a player x seconds before a fall into a cliff grants a kill
-  * Deal Damage
-  * Block Damage
   * Finish Objective
 
 EP are instantly awarded and visibly increase the size of the EP bar.
+
+#### EP intervalls
+Every 5 seconds, EP are granted for players that participated in the fight/objective.
+If a player was at any time during that interval close to an enemy or an objective and either moved or tagged an objective, the player will be granted **20 EP**. In addition, if a player actively participated in the fight by (1) dealing damage, (2) blocking damage, (3) receiving damage he will be granted an additional **10 EP**.
 
 ### Stages
 The goal is to reach the third evolution stage as the first player.

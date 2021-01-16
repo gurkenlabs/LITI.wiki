@@ -61,7 +61,7 @@ Channel the egg for 4 seconds to destroy it and gain EP
 ## Pre-Game
 Fade in. Camera starts zoomed in to the first chicken objective and then zooms out slowly while a countdown appears. Players are unlocked once the countdown has finished.
 
-##Post-Game
+## Post-Game
 Once a player has reached the third evolution stage, the game updates in slow motion, and a half transparent black overlay appears. A text appears in the winner's player color - Player XY wins! Players can still move in slowmotion, but after the text has appeared, everything is locked and the game fades out to the score screen. 
 On the score screen, we see all players. Similarly to CS:GO, they get certain Awards/Titles for ingame achievements such as rescuing the most chicken, falling off the map most often, killing the most foes, etc...
 Below that, the score board shows all scores tracked during playtime. 

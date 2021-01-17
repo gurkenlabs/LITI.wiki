@@ -8,6 +8,9 @@ togglable Post-Game score graphs (think of AoM): EP, HP, DPS, etc. for each play
 ### Abilities
  * Blocking could reflect damage on the shaman to extend the "glass-cannon" like char
 
+### Objectives
+Spawn a big fish in the pond that can be channeled (similarly to the egg). 
+
 ### Gamemode: Extinction
 The goal of the game is to extinct all other tribes. This is only possible in stage 3 in which death is permanent.
 Once the first player reaches the third evolution stage, death is permanent and the goal is to extinct all other tribes.
